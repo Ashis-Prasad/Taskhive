@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/styleforothers.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Agbalumo&family=Comic+Relief:wght@400;700&family=Cookie&family=Edu+SA+Beginner:wght@400..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Momo+Signature&family=Permanent+Marker&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <title>TaskHive</title>
+</head>
+<body>
+    <div class="navigation">
+        <div class="top">
+            <div class="logoimage">
+                <img src="Logoimage.png" alt="logoimage">
+            </div>
+            <div class="logoname">
+                <a href="#">TaskHive</a>
+            </div>
+        </div>
+
+        <div class="center">
+            <div class="navigatingbars Dashboard">
+                <i class="fa-solid fa-house"></i>
+                <a href="http://localhost:8080/dashboard">Dashboard</a>
+            </div>
+            <div class="navigatingbars Alltasks">
+                <i class="fa-solid fa-file-image"></i>
+                <a href="http://localhost:8080/alltasks">All Tasks</a>
+            </div>
+        </div>
+
+        <div class="bottom">
+            <p>Stay focused<br>Keep going&#128522;</p>
+        </div>
+    </div>
+
+    <div class="mainbody">
+
+        <div class="heading">
+            <a href="http://localhost:8080/alltasks">
+                <i class="fa-solid fa-arrow-left-long"></i>
+                <p>others</p>
+            </a>
+        </div>
+
+        <div class="box">
+            <div class="leftcontents">
+                <div class="othersicon">
+                    <i class="fa-solid fa-briefcase"></i>
+                </div>
+
+                <div class="wordings">
+                    <p class="othersword">others</p>
+                    <p class="numofotherstasks">3 tasks</p>
+                </div>
+            </div>
+
+            <div class="rightcontents">
+                <p class="wordings">Better plans<br>Bigger dreams&#129400;</p>
+            </div>
+        </div>
+
+        <div class="addnewtaskinputbox">
+            <form method="post" action="/others">
+                <input type="text" name="newtask" placeholder="Add new task here...">
+                <button type="submit">Add</button>
+            </form>
+        </div>
+
+        <div class="separator">
+
+            <a href="http://localhost:8080/others" class="button">
+                <div class="showtasks All">
+                    <p class="All">All
+                        <span class="number-circle">
+                            <%=user.tasks.others.Pending.length+
+                            user.tasks.others.Inprogress.length+
+                            user.tasks.others.Completed.length%>
+                        </span>
+                    </p>
+                </div>
+            </a>
+
+            <a href="#" class="button">
+                <div class="showtasks">
+                    <p class="Pending">Pending<span class="number-circle"><%=user.tasks.others.Pending.length%></span></p>
+                </div>
+            </a>
+
+            <a href="#" class="button">
+                <div class="showtasks">
+                    <p class="Inprogress">In Progress
+                        <span class="number-circle"><%=user.tasks.others.Inprogress.length%></span>
+                    </p>
+                </div>
+            </a>
+
+            <a href="#" class="button">
+                <div class="showtasks">
+                    <p class="Completed">Completed
+                        <span class="number-circle"><%=user.tasks.others.Completed.length%></span>
+                    </p>
+                </div>
+            </a>
+
+        </div>
+
+        <div class="showntasks">
+
+            <%
+            let allstatus = ["Pending", "Inprogress", "Completed"];
+
+            for(let status of allstatus){
+                for(let i=0;i<user.tasks.others[status].length;i++){
+            %>
+
+            <div class="task">
+
+                <div class="leftcontents">
+                    <input type="checkbox" name="taskcheckbox" class="checkbox-styling">
+                    <p class="label-styling"><%=user.tasks.others[status][i]%></p>
+                </div>
+
+                <div class="rightcontents">
+
+                    <div class="options">
+
+                        <div class="selectedoption <%=status.toLowerCase()%>">
+                            <i class="fa-solid fa-circle"></i>
+                            <p><%=status%></p>
+                            <i class="fa-solid fa-caret-down"></i>
+                        </div>
+
+                        <div class="other-options_all">
+
+                            <form action="/others/status/<%=status%>/Pending/<%=i%>" method="POST">
+                                <button type="submit" class="other-options otheroptions1">
+                                    <i class="fa-solid fa-circle"></i>
+                                    <p>Pending</p>
+                                </button>
+                            </form>
+
+                            <form action="/others/status/<%=status%>/Inprogress/<%=i%>" method="POST">
+                                <button type="submit" class="other-options otheroptions2">
+                                    <i class="fa-solid fa-circle"></i>
+                                    <p>Inprogress</p>
+                                </button>
+                            </form>
+
+                            <form action="/others/status/<%=status%>/Completed/<%=i%>" method="POST">
+                                <button type="submit" class="other-options otheroptions3">
+                                    <i class="fa-solid fa-circle"></i>
+                                    <p>Completed</p>
+                                </button>
+                            </form>
+
+                        </div>
+
+                    </div>
+                    <form action="/others/delete/<%=status%>/<%=i%>" method="POST"> 
+                        <button type="submit" class="delete-btn"> 
+                            <i class="fa-solid fa-trash-can"></i> 
+                        </button> 
+                    </form> 
+                </div>
+
+            </div>
+
+            <%
+                }
+            }
+            %>
+
+        </div>
+
+    </div>
+</body>
+</html>

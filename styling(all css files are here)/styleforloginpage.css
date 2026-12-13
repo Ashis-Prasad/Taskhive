@@ -1,0 +1,111 @@
+*{
+    box-sizing: border-box;
+    font-family: "Inter", sans-serif;
+}
+
+body{
+    height:100vh;
+    margin:0;
+    background-image: url(backgroundimage3.png);
+    background-size: cover ;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+
+.loginbox{
+    height: 475px;
+    width:550px;
+    background-color: rgb(196, 215, 252);
+    border-radius:18px;
+    box-shadow: 0px 5px 20px rgb(207, 134, 255);
+}
+
+.loginbox .userimage{
+    display: flex;
+    justify-content: center;
+    margin-top:40px;
+    margin-bottom:20px;
+}
+
+.loginbox .userimage img{
+    height:100px;
+    width:100px;
+}
+
+.loginbox .Welcomebackmessage{
+    margin-bottom:10px;
+    display: flex;
+    justify-content: center;
+}
+
+.loginbox .Welcomebackmessage p{
+    font-size: 35px;
+    margin:0px;
+    font-family: "Inter", sans-serif;
+}
+
+.loginbox .usermessage{
+    display: flex;
+    justify-content: center;
+}
+
+.loginbox .usermessage p{
+    margin:0px;
+    font-size: 18px;
+    color: rgb(110, 119, 137);
+    margin-bottom: 30px;
+}
+.loginform .inputbox {
+    position: relative;
+    width: 100%;
+    height: 70px;
+    margin-bottom: 30px;
+    display: flex;
+    justify-content: center;
+}
+
+.loginform .inputbox i {
+    position: absolute;
+    left: 80px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 25px;
+    color: rgb(90, 110, 165);
+    z-index: 2;
+}
+
+.loginform .inputbox input {
+    width: 80%;
+    height: 90%;
+    border-radius: 18px;
+    border:none;
+    background-color: rgba(255, 255, 255, 0.45);
+    padding-left: 75px;
+    padding-right: 20px;
+    font-size: 20px;
+    outline: none;
+}
+
+.loginform .inputbox input::placeholder {
+    color: rgb(150, 165, 200);
+}
+
+.loginform .loginbutton {
+    width: 75%;
+    height: 65px;
+    border: none;
+    border-radius: 17px;
+    background: linear-gradient(
+        90deg,
+        #3f82ed 0%,
+        #735df2 50%,
+        #9749e9 100%
+    );
+    color: white;
+    font-size: 24px;
+    font-family: "Inter", sans-serif;
+    cursor: pointer;
+    margin-left:70px;
+}

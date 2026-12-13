@@ -1,0 +1,284 @@
+*{
+    box-sizing:border-box;
+}
+body{
+    display: flex;
+    margin: 0;
+}
+.navigation{
+    height: 100vh;
+    width: 320px;
+    background:linear-gradient(
+        135deg,
+        #1426c8 0%,
+        #2622a3 35%,
+        #8e2cbf 70%,
+        #c63286 100%
+    );
+}
+
+.navigation .top {
+    height:60px;
+    width:265px;
+    margin:20px 30px;
+    display: flex;
+}
+
+.navigation .top .logoimage img{
+    height: 60px;
+    width: 60px;
+    margin-right:20px;
+}
+
+.navigation .top .logoname{
+    flex:1;
+    display:flex;
+    align-items: center;
+}
+
+.navigation .top .logoname a{
+    font-family: "Momo Signature", cursive;
+    background: linear-gradient(
+        135deg,
+        yellow 0%,
+        rgb(0, 211, 0) 50%,
+        rgb(1, 181, 1) 100%
+    );
+    font-size: 35px;
+    background-clip: text;
+    color: transparent;
+    text-decoration: none;
+    font-weight: 700;
+}
+
+.navigation .center{
+    height:450px;
+    width:265px;
+    margin:30px 30px;
+    
+}
+
+.navigation .center .navigatingbars{
+    height: 60px;
+    width: 265px;
+    display:flex;
+    margin-bottom:25px;
+}
+
+.navigation .center .navigatingbars:hover{
+    border-radius:18px;
+    box-shadow: 0px 0px 10px #00eeff;
+    background-color: #0088e6;
+}
+
+.navigation .center .navigatingbars:active{
+    border-radius:18px;
+    box-shadow: 0px 0px 15px #0088e6;
+    background-color: #0088e6;
+}
+
+.navigation .center .Alltasks{
+    border-radius:18px;
+    box-shadow: 0px 0px 15px #0088e6;
+    background-color: #0088e6;
+}
+
+.navigation .center .navigatingbars i{
+    margin:13px 20px;
+    font-size: 28px;
+    color:aliceblue;
+}
+
+.navigation .center .navigatingbars a{
+    flex:1;
+    margin: 8px 5px;
+    font-size: 26px;
+    text-decoration: none;
+    color:aliceblue;
+    font-family: "Agbalumo", system-ui;
+}
+
+.navigation .bottom{
+    height:100px;
+    width:265px;
+    margin:20px 30px;
+}
+
+.navigation .bottom p{
+    font-family: "Edu SA Beginner", cursive;
+    font-size:28px;
+    color:rgb(172, 172, 172);
+}
+
+.mainbody{
+    flex:1;
+    font-family: "Poppins", sans-serif;
+    margin:30px 60px;
+}
+
+.mainbody .heading p{
+    font-size:40px;
+    font-weight: 700;
+    margin-top:0px;
+    padding-left:10px;
+    box-shadow: -8px 0px #8e2cbf;
+    background: linear-gradient(
+        135deg,
+        #754BF2 0%,
+        #C16CD6 15%,
+        #F46A8A 100%
+    );
+    background-clip:text;
+    color:transparent;
+}
+.mainbody .fivecards{
+    display: flex;
+    gap:35px;
+    flex-wrap: wrap;
+}
+
+.fivecards .cards{
+    height: 220px;
+    width:320px;
+    border-radius: 18px;
+}
+
+.cards i{
+    font-size:36px;
+    margin: 35px;
+}
+
+.cards p{
+    font-size: 27px;
+    margin:0px;
+    margin-left:30px;
+    font-weight: 600;
+}
+
+.cards p span{
+    font-size: 20px;
+    margin:0px;
+}
+
+.card1link{
+    text-decoration: none;
+}
+
+.card1{
+    background-color: #f9e4fd;
+}
+
+.cards .fa-briefcase{
+    color:#8800cc;
+}
+
+.cards .Work{
+    color: rgb(106, 0, 177);
+}
+
+.cards .numofworktask{
+    color:#b891c2;
+}
+
+.card1:hover{
+    box-shadow: 0px 0px 10px rgb(223, 160, 255);
+}
+
+.card2link{
+    text-decoration: none;
+}
+
+.card2{
+    background-color: #e1ffdf;
+}
+
+.cards .fa-user{
+    color:#31bf2c;
+}
+
+.cards .Personal{
+    color: rgb(0, 177, 9);
+}
+
+.cards .numofpersonaltask{
+    color:#7adf78;
+}
+
+.card2:hover{
+    box-shadow: 0px 0px 10px rgb(173, 255, 160);
+}
+
+.card3link{
+    text-decoration: none;
+}
+
+.card3{
+    background-color:
+    #fdf7c6;
+}
+
+.cards .fa-book-open{
+    color:#aea72b;
+}
+
+.cards .Learning{
+    color: rgb(174, 174, 0);
+}
+
+.cards .numoflearningtask{
+    color:#c8c397;
+}
+
+.card3:hover{
+    box-shadow: 0px 0px 10px rgb(252, 255, 92);
+}
+
+.card4link{
+    text-decoration: none;
+}
+
+.card4{
+    background-color:
+    #fcd0d0;
+}
+
+.cards .fa-dumbbell{
+    color:#bf2c2c;
+}
+
+.cards .Fitness{
+    color: rgb(177, 0, 0);
+}
+
+.cards .numoffitnesstask{
+    color:#c78989;
+}
+
+.card4:hover{
+    box-shadow: 0px 0px 10px rgb(255, 151, 151);
+}
+
+.card5link{
+    text-decoration: none;
+}
+
+.card5{
+    background-color:
+    #dce3ff;
+}
+
+.cards .fa-ellipsis{
+    color:#2c4ebf;
+}
+
+.cards .Others{
+    color: rgb(0, 50, 177);
+}
+
+.cards .numofothertask{
+    color:#a6a6c6;
+}
+
+.card5:hover{
+    box-shadow: 0px 0px 10px rgb(151, 177, 255);
+}

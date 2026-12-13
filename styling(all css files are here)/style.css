@@ -1,0 +1,364 @@
+*{
+    box-sizing:border-box;
+}
+body{
+    display: flex;
+    margin: 0;
+}
+.navigation{
+    height: 100vh;
+    width: 320px;
+    background:linear-gradient(
+        135deg,
+        #1426c8 0%,
+        #2622a3 35%,
+        #8e2cbf 70%,
+        #c63286 100%
+    );
+}
+
+.navigation .top {
+    height:60px;
+    width:265px;
+    margin:20px 30px;
+    display: flex;
+}
+
+.navigation .top .logoimage img{
+    height: 60px;
+    width: 60px;
+    margin-right:20px;
+}
+
+.navigation .top .logoname{
+    flex:1;
+    display:flex;
+    align-items: center;
+}
+
+.navigation .top .logoname a{
+    font-family: "Momo Signature", cursive;
+    background: linear-gradient(
+        135deg,
+        yellow 0%,
+        rgb(0, 211, 0) 50%,
+        rgb(1, 181, 1) 100%
+    );
+    font-size: 35px;
+    background-clip: text;
+    color: transparent;
+    text-decoration: none;
+    font-weight: 700;
+}
+
+.navigation .center{
+    height:450px;
+    width:265px;
+    margin:30px 30px;
+}
+
+.navigation .center .navigatingbars{
+    height: 60px;
+    width: 265px;
+    display:flex;
+    margin-bottom:25px;
+}
+
+.navigation .center .navigatingbars:hover{
+    border-radius:18px;
+    box-shadow: 0px 0px 10px #00eeff;
+    background-color: #0088e6;
+}
+
+.navigation .center .navigatingbars:active{
+    border-radius:18px;
+    box-shadow: 0px 0px 15px #0088e6;
+    background-color: #0088e6;
+}
+
+.navigation .center .Dashboard{
+    border-radius:18px;
+    box-shadow: 0px 0px 15px #0088e6;
+    background-color: #0088e6;
+}
+
+.navigation .center .navigatingbars i{
+    margin:13px 20px;
+    font-size: 28px;
+    color:aliceblue;
+}
+
+.navigation .center .navigatingbars a{
+    flex:1;
+    margin: 8px 5px;
+    font-size: 26px;
+    text-decoration: none;
+    color:aliceblue;
+    font-family: "Agbalumo", system-ui;
+}
+
+.navigation .bottom{
+    height:100px;
+    width:265px;
+    margin:20px 30px;
+}
+
+.navigation .bottom p{
+    font-family: "Edu SA Beginner", cursive;
+    font-size:28px;
+    color:rgb(172, 172, 172);
+}
+
+.mainbody{
+    flex:1;
+    font-family: "Poppins", sans-serif;
+    margin:30px 60px;
+}
+
+.mainbody .heading{
+    font-size:40px;
+    font-weight: 700;
+    margin:0px;
+}
+
+.mainbody .heading .Username{
+    background: linear-gradient(
+        135deg,
+        #754BF2 0%,
+        #C16CD6 55%,
+        #F46A8A 100%
+    );
+    background-clip:text;
+    color:transparent;
+}
+
+.mainbody .remainingtextofheading{
+    color:grey;
+    margin-top:0px;
+    margin-bottom:20px;
+}
+
+.mainbody .fourcards{
+    display: flex;
+    gap:20px;
+}
+
+.fourcards .cards{
+    height: 165px;
+    width:260px;
+    border-radius: 18px;
+}
+
+.cards i{
+    font-size:36px;
+    margin:20px;
+}
+
+.cards p{
+    font-size: 20px;
+    margin:0px;
+    margin-left:25px;
+    font-weight: 600;
+}
+
+.cards p span{
+    font-size: 35px;
+    margin:0px;
+    font-weight: 700;
+}
+
+.card1{
+    background-color: #f9dfff;
+}
+
+.cards .fa-circle-check{
+    color:#8e2cbf;
+}
+
+.cards .Totaltasks{
+    color:#b681c4;
+}
+
+.cards .totaltasknum{
+    color: rgb(106, 0, 177);
+}
+
+.card1:hover{
+    box-shadow: 0px 0px 5px rgb(223, 160, 255);
+}
+
+.card2{
+    background-color: #e1ffdf;
+}
+
+.cards .fa-hourglass-half{
+    color:#31bf2c;
+}
+
+.cards .Inprogress{
+    color:#83c481;
+}
+
+.cards .inprogresstasksnum{
+    color: rgb(0, 177, 9);
+}
+
+.card2:hover{
+    box-shadow: 0px 0px 5px rgb(173, 255, 160);
+}
+
+.card3{
+    background-color:
+    #fdf7c6;
+}
+
+.cards .fa-clock{
+    color:#bfb82c;
+}
+
+.cards .Pending{
+    color:#c4bc81;
+}
+
+.cards .Pendingnum{
+    color: rgb(177, 177, 0);
+}
+
+.card3:hover{
+    box-shadow: 0px 0px 5px rgb(252, 255, 92);
+}
+
+.card4{
+    background-color:
+    #fcd0d0;
+}
+
+.cards .fa-square-check{
+    color:#bf2c2c;
+}
+
+.cards .Completed{
+    color:#c48181;
+}
+
+.cards .Completednum{
+    color: rgb(177, 0, 0);
+}
+
+.card4:hover{
+    box-shadow: 0px 0px 5px rgb(255, 151, 151);
+}
+
+.separator{
+    display: flex;
+    gap:760px;
+}
+
+.separator .leftsidewords{
+    font-size: 30px;
+    font-weight: 600;
+}
+
+.separator .rightsidewords{
+    display: flex;
+}
+
+.separator .rightsidewords a{
+    font-size: 20px;
+    margin:35px 0px;
+    color:rgb(180, 180, 180);
+    text-decoration: none;
+}
+
+.separator .rightsidewords i{
+    margin:40px 10px;
+    color:rgb(185, 185, 185);
+}
+
+.Alltaskslisting{
+    height: 265px;
+    width: 1100px;
+    border-radius: 18px;
+    box-shadow: 0px 0px 30px rgb(224, 224, 224);
+    border-radius:15px;
+    padding:25px 40px;
+    overflow-y: auto;
+}
+
+.Alltaskslisting .notasksmessage{
+    font-size: 25px;
+    color:rgb(204, 204, 204);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.Alltaskslisting .heading p{
+    font-size:26px;
+    margin-top:0px;
+    padding-left:10px;
+    
+}
+
+.Alltaskslisting .heading .worktasksheading{
+    box-shadow: -6px 0px #8e2cbf;
+    background: linear-gradient(
+        135deg,
+        #754BF2 0%,
+        #C16CD6 15%,
+        #F46A8A 100%
+    );
+    background-clip:text;
+    color:transparent;
+}
+.Alltaskslisting .heading .tasks p{
+    font-size:20px;
+}
+
+.Alltaskslisting .heading .personaltasksheading{
+    box-shadow: -6px 0px #2cbf38;
+    background: linear-gradient(
+        135deg,
+        #dcf24b 0%,
+        #a6d66c 15%,
+        #6af46c 100%
+    );
+    background-clip:text;
+    color:transparent;
+}
+
+.Alltaskslisting .heading .learningtasksheading{
+    box-shadow: -6px 0px #ffcc00;
+    background: linear-gradient(
+        135deg,
+        #f2ac4b 0%,
+        #cfd66c 15%,
+        #ffe600 100%
+    );
+    background-clip:text;
+    color:transparent;
+}
+
+.Alltaskslisting .heading .fitnesstasksheading{
+    box-shadow: -6px 0px #bf2c2c;
+    background: linear-gradient(
+        135deg,
+        #ffabab 0%,
+        #dc3232 15%,
+        #ff0000 100%
+    );
+    background-clip:text;
+    color:transparent;
+}
+
+.Alltaskslisting .heading .otherstasksheading{
+    box-shadow: -6px 0px #0061fe;
+    background: linear-gradient(
+        135deg,
+        #4bf2ec 0%,
+        #6c88d6 15%,
+        #7a6af4 100%
+    );
+    background-clip:text;
+    color:transparent;
+}
