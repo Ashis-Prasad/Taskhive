@@ -65,7 +65,7 @@ app.get("/", (req, res) => {
 });
 
 app.get("/login", (req, res) => {
-  res.render("loginpage.ejs");
+  res.render("Loginpage.ejs");
 });
 
 app.post("/dashboard", (req, res) => {
